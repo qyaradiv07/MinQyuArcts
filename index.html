@@ -2,51 +2,70 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Event Registration Form</title>
+    <title>Lomba Melukis Kreatif 2026</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="main_content">
         <div class="form_box">
             <div class="form_title">
-                EVENT REGISTRATION FORM
+                🎨 Lomba Melukis Kreatif 2026
             </div>
             <div class="form_content">
                 <form>
-                    <label class="form_label">Name</label>
-                    <input type="text" name="first_name" class="form_textbox_short" placeholder="First Name">
-                    <input type="text" name="last_name" class="form_textbox_short" placeholder="Last Name">
+                    <label class="form_label">Nama</label>
+                    <input type="text" name="first_name" class="form_textbox_short" placeholder="Nama Depan">
+                    <input type="text" name="last_name" class="form_textbox_short" placeholder="Nama Belakang">
 
-                    <label class="form_label">Company</label>
-                    <input type="text" name="company" class="form_textbox">
+                    <label class="form_label">Kampus Kamu</label>
+                    <input type="text" name="campus" class="form_textbox" placeholder="Nama Universitas/Kampus">
 
                     <label class="form_label">Email</label>
-                    <input type="email" name="email" class="form_textbox">
+                    <input type="email" name="email" class="form_textbox" placeholder="email@domain.com">
 
-                    <label class="form_label">Phone</label>
-                    <input type="text" name="area_code" class="form_textbox_short" placeholder="Area Code">
-                    <input type="text" name="phone_number" class="form_textbox_short" placeholder="Phone Number">
+                    <label class="form_label">No HP</label>
+                    <input type="text" name="area_code" class="form_textbox_short" placeholder="Kode Area">
+                    <input type="text" name="phone_number" class="form_textbox_short" placeholder="Nomor HP">
 
-                    <label class="form_label">Subject</label>
-                    <select name="subject" class="form_textbox">
-                        <option value="">Choose Option</option>
-                        <option value="1">Subject 1</option>
-                        <option value="2">Subject 2</option>
+                    <label class="form_label">Judul Karya</label>
+                    <input type="text" name="art_title" class="form_textbox" placeholder="Judul lukisanmu">
+
+                    <label class="form_label">Upload Foto Karya</label>
+                    <input type="file" name="art_file" class="form_textbox">
+
+                    <label class="form_label">Deskripsi Singkat Karya</label>
+                    <textarea name="art_description" class="form_textbox" placeholder="Ceritakan sedikit tentang karya kamu..."></textarea>
+
+                    <label class="form_label">Kategori / Pilihan</label>
+                    <select name="category" class="form_textbox">
+                        <option value="">Pilih Kategori</option>
+                        <option value="alam">Alam & Lingkungan</option>
+                        <option value="kehidupan">Kehidupan Sehari-hari</option>
+                        <option value="fantasi">Fantasi & Imajinasi</option>
                     </select>
 
-                    <label class="form_label">Are you an existing customer?</label>
-                    <ul class="form_radio_horizontal">
+                    <!-- Rules ditampilkan dulu -->
+                    <div class="form_rules">
+                        <p>Peraturan Lomba:</p>
+                        <ol>
+                            <li>Karya harus <strong>orisinil</strong>, dibuat sendiri oleh peserta.</li>
+                            <li>Setiap peserta <strong>hanya boleh mendaftar 1 karya</strong>.</li>
+                            <li>Karya dapat berupa <strong>lukisan fisik atau digital</strong> sesuai kategori.</li>
+                            <li>Peserta wajib mengisi semua <strong>field wajib</strong> dengan benar.</li>
+                            <li>Pihak panitia berhak <strong>menolak karya yang tidak sesuai aturan</strong> atau tidak lengkap.</li>
+                        </ol>
+                    </div>
+
+                    <!-- Checkbox setelah rules -->
+                    <label class="form_label">Setuju dengan aturan lomba?</label>
+                    <ul class="form_checkbox">
                         <li>
-                            <input type="radio" name="is_existing" value="yes" checked>
-                            <span>Yes</span>
-                        </li>
-                        <li>
-                            <input type="radio" name="is_existing" value="no">
-                            <span>No</span>
+                            <input type="checkbox" name="agree" value="yes">
+                            <span>Ya, saya setuju</span>
                         </li>
                     </ul>
 
-                    <input type="button" value="REGISTER" class="form_button_red">
+                    <input type="submit" value="DAFTAR" class="form_button">
                 </form>
             </div>
         </div>
