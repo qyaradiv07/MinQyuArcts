@@ -1,38 +1,52 @@
-/* Styling sederhana untuk form */
+/* Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
-    padding: 20px;
+    background-color: #fff9f4; /* cream soft */
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+#main_content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
 }
 
 .form_box {
-    background-color: #fff;
-    padding: 20px;
-    max-width: 500px;
-    margin: 0 auto;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background: #ffeef2; /* soft pink */
+    border-radius: 15px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .form_title {
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #d6336c; /* deep pink */
     text-align: center;
+    margin-bottom: 20px;
 }
 
-.form_label {
+.form_content label.form_label {
     display: block;
+    margin-top: 15px;
     margin-bottom: 5px;
-    font-weight: bold;
+    font-weight: 500;
 }
 
-.form_textbox, .form_textbox_short, select {
+.form_textbox, .form_textbox_short, textarea, select {
     width: 100%;
-    padding: 8px;
-    margin-bottom: 15px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid #f7d4d9; /* soft pink border */
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
 }
 
 .form_textbox_short {
@@ -41,28 +55,34 @@ body {
     margin-right: 10px;
 }
 
-.form_radio_horizontal {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    gap: 10px;
-    margin-bottom: 15px;
+textarea {
+    height: 80px;
+    resize: none;
 }
 
-.form_radio_horizontal li {
-    display: flex;
-    align-items: center;
-}
-
-.form_button_red {
-    background-color: #ff4d4d;
-    color: white;
-    padding: 10px 15px;
+.form_button {
+    background-color: #d1f7d6; /* soft green */
+    color: #d6336c; /* deep pink text */
     border: none;
-    border-radius: 4px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
-.separator {
-    margin-bottom: 15px;
+.form_button:hover {
+    background-color: #baf0ba;
+    transform: translateY(-2px);
+}
+
+.form_checkbox li {
+    list-style: none;
+    margin-top: 5px;
+}
+
+.form_checkbox input[type="checkbox"] {
+    margin-right: 10px;
 }
